@@ -202,12 +202,17 @@
     },
     {
       "scope": [
-        "entity.other.attribute-name",
         "support.type.property-name",
         "support.type.vendored.property-name"
       ],
       "settings": {
         "foreground": "#bababa"
+      }
+    },
+    {
+      "scope": "entity.other.attribute-name",
+      "settings": {
+        "foreground": "#57a8f5"
       }
     },
     {
