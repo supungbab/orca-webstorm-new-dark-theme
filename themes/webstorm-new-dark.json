@@ -17,7 +17,6 @@
     "--worktree-sidebar-active": "#42454a",
     "--host-badge": "#4f5156",
     "--tab-bar": "#1e1f22",
-    "--tab-inactive": "#1e1f22",
     "--split-divider": "#393b40",
     "--diff-added": "#629755",
     "--diff-added-background": "#3a60834d",
