@@ -14,11 +14,7 @@
 
 ## Install
 
-```sh
-orca plugin install supungbab/orca-webstorm-new-dark-theme
-```
-
-Then choose **WebStorm New Dark** under Settings → Appearance, for both the app theme and the terminal theme.
+In Orca, open **Settings → Plugins**, search for **WebStorm New Dark** and install it. Orca switches the app theme and the terminal theme to it right away, and the notice that appears has a **Switch back** button.
 
 ## What it contains
 
