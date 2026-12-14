@@ -34,6 +34,7 @@
     "--muted-foreground": "#83868c",
     "--accent-foreground": "#ffffff",
     "--ring": "#3574f0",
+    "--editor-selection": "#214283",
     "--sidebar-foreground": "#dfe1e5",
     "--host-badge-foreground": "#ffffff",
     "--tab-active-foreground": "#ffffff",
