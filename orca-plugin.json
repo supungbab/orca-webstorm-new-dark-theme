@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 2,
+  "id": "webstorm-new-dark-theme",
+  "publisher": "supungbab",
+  "name": "WebStorm New Dark (Unofficial)",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Unofficial port of eenaree's WebStorm New UI Theme for VS Code: New Dark app, code and terminal colors. Not affiliated with or endorsed by JetBrains.",
+  "license": "MIT",
+  "repository": "https://github.com/supungbab/orca-webstorm-new-dark-theme",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "webstorm-new-dark",
+        "title": "WebStorm New Dark",
+        "path": "themes/webstorm-new-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "webstorm-new-dark",
+        "title": "WebStorm New Dark",
+        "path": "terminal/webstorm-new-dark.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
