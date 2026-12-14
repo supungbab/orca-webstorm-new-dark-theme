@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "webstorm-new-dark-theme",
   "name": "WebStorm New Dark (Unofficial)",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "execution": "data",
   "description": "Unofficial port of eenaree's WebStorm New UI Theme for VS Code: New Dark app, code and terminal colors. Not affiliated with or endorsed by JetBrains.",
   "license": "MIT",

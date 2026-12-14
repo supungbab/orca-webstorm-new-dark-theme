@@ -38,7 +38,7 @@
     "--sidebar-foreground": "#dfe1e5",
     "--host-badge-foreground": "#ffffff",
     "--tab-active-foreground": "#ffffff",
-    "--tab-inactive-foreground": "#bbbdc0",
+    "--tab-inactive-foreground": "#cdd0d5",
     "--text-link": "#6a9bfa",
     "--git-decoration-added": "#629755",
     "--git-decoration-modified": "#6897bb",
