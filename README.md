@@ -1,8 +1,16 @@
-# WebStorm New Dark (Unofficial) for Orca
+<p align="center">
+  <img src="images/cover.png" alt="WebStorm New Dark for Orca: a TypeScript editor and a terminal in the theme's colors">
+</p>
 
-An [Orca](https://www.onorca.dev) theme plugin with the colors of the WebStorm New UI "New Dark" theme: app UI, code highlighting and terminal.
+<h1 align="center">WebStorm New Dark (Unofficial) for Orca</h1>
 
-> Unofficial. Not affiliated with or endorsed by JetBrains. WebStorm is a trademark of JetBrains s.r.o.
+<p align="center">
+  The WebStorm New UI "New Dark" colors for <a href="https://www.onorca.dev">Orca</a>: app UI, code highlighting and terminal.
+</p>
+
+<p align="center">
+  <sub>Unofficial. Not affiliated with or endorsed by JetBrains. WebStorm is a trademark of JetBrains s.r.o.</sub>
+</p>
 
 ## Install
 
