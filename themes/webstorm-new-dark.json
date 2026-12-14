@@ -36,7 +36,7 @@
     "--ring": "#3574f0",
     "--sidebar-foreground": "#dfe1e5",
     "--host-badge-foreground": "#ffffff",
-    "--tab-active-foreground": "#dfe1e5",
+    "--tab-active-foreground": "#ffffff",
     "--tab-inactive-foreground": "#bbbdc0",
     "--text-link": "#6a9bfa",
     "--git-decoration-added": "#629755",
