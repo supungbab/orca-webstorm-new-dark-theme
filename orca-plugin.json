@@ -1,15 +1,15 @@
 {
   "manifestVersion": 2,
   "id": "webstorm-new-dark-theme",
-  "name": "WebStorm New Dark (Unofficial)",
-  "version": "1.0.13",
+  "name": "WebStorm New UI Theme (Unofficial)",
+  "version": "1.1.0",
   "execution": "data",
-  "description": "Unofficial port of eenaree's WebStorm New UI Theme for VS Code: New Dark app, code and terminal colors. Not affiliated with or endorsed by JetBrains.",
+  "description": "Unofficial port of eenaree's WebStorm New UI Theme for VS Code: New Dark and New Light app, code and terminal colors. Not affiliated with or endorsed by JetBrains.",
   "license": "MIT",
   "repository": "https://github.com/supungbab/orca-webstorm-new-dark-theme",
   "cover": {
     "path": "images/cover.png",
-    "alt": "WebStorm New Dark theme colors: a TypeScript editor with WebStorm syntax colors and a terminal with the ANSI palette"
+    "alt": "WebStorm New Dark and New Light theme colors: a TypeScript editor and a terminal, split diagonally between the dark and the light theme"
   },
   "engines": {
     "orca": ">=1.4.246"
@@ -20,6 +20,11 @@
         "id": "webstorm-new-dark",
         "title": "WebStorm New Dark",
         "path": "themes/webstorm-new-dark.json"
+      },
+      {
+        "id": "webstorm-new-light",
+        "title": "WebStorm New Light",
+        "path": "themes/webstorm-new-light.json"
       }
     ],
     "terminalThemes": [
@@ -27,6 +32,11 @@
         "id": "webstorm-new-dark",
         "title": "WebStorm New Dark",
         "path": "terminal/webstorm-new-dark.json"
+      },
+      {
+        "id": "webstorm-new-light",
+        "title": "WebStorm New Light",
+        "path": "terminal/webstorm-new-light.json"
       }
     ]
   },
